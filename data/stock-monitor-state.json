@@ -24,7 +24,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     },
     "LULU": {
@@ -55,7 +55,7 @@
         "close": 91.88,
         "provider": "tiingo"
       },
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     },
     "TSLA": {
@@ -81,7 +81,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     },
     "NVDA": {
@@ -93,44 +93,28 @@
         "close": 125.53,
         "provider": "tiingo"
       },
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     },
     "ADBE": {
       "support": null,
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     },
     "DECK": {
-      "support": {
-        "low": 77.51,
-        "high": 79.97,
-        "center": 78.74,
-        "evidence": [
-          {
-            "kind": "estimated_volume_cluster",
-            "center": 78.74285714285709,
-            "share_of_120d_volume": 0.063
-          }
-        ],
-        "confidence": "中",
-        "reason": "近50日多次触及该估计成交密集区且未收盘跌破，但缺少均线汇合。",
-        "set_on": "2026-09-21"
-      },
-      "below_dates": [
-        "2026-12-07"
-      ],
+      "support": null,
+      "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     },
     "MSFT": {
       "support": null,
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     },
     "V": {
@@ -151,7 +135,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     },
     "TRI": {
@@ -172,7 +156,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     },
     "RELX": {
@@ -198,7 +182,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     },
     "SPGI": {
@@ -219,7 +203,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     },
     "INTC": {
@@ -231,7 +215,7 @@
         "close": 52.25,
         "provider": "tiingo"
       },
-      "last_scan_date": "2026-12-07",
+      "last_scan_date": "2026-12-08",
       "provider": "tiingo"
     }
   }
