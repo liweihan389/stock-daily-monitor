@@ -24,7 +24,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     },
     "LULU": {
@@ -55,7 +55,7 @@
         "close": 91.88,
         "provider": "tiingo"
       },
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     },
     "TSLA": {
@@ -79,9 +79,11 @@
         "reason": "20日上行均线与估计成交密集区汇合；现价已回到其上，但近期曾在下方交易，尚待回踩确认。",
         "set_on": "2026-09-21"
       },
-      "below_dates": [],
+      "below_dates": [
+        "2026-12-09"
+      ],
       "low_alert": null,
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     },
     "NVDA": {
@@ -93,28 +95,28 @@
         "close": 125.53,
         "provider": "tiingo"
       },
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     },
     "ADBE": {
       "support": null,
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     },
     "DECK": {
       "support": null,
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     },
     "MSFT": {
       "support": null,
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     },
     "V": {
@@ -135,7 +137,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     },
     "TRI": {
@@ -156,7 +158,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     },
     "RELX": {
@@ -182,7 +184,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     },
     "SPGI": {
@@ -203,7 +205,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     },
     "INTC": {
@@ -215,7 +217,7 @@
         "close": 52.25,
         "provider": "tiingo"
       },
-      "last_scan_date": "2026-12-08",
+      "last_scan_date": "2026-12-09",
       "provider": "tiingo"
     }
   }
