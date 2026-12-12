@@ -24,47 +24,26 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     },
     "LULU": {
-      "support": {
-        "low": 96.02,
-        "high": 99.19,
-        "center": 97.6,
-        "evidence": [
-          {
-            "kind": "estimated_volume_cluster",
-            "center": 98.1900642857143,
-            "share_of_120d_volume": 0.066
-          },
-          {
-            "kind": "ma20",
-            "center": 97.01299999999999,
-            "rising_5d": false
-          }
-        ],
-        "confidence": "低",
-        "reason": "收盘重新站回候选区，20日均线与日线估计成交密集区重合；但均线仍下行、成交集中度有限，需观察后续回踩。",
-        "set_on": "2026-10-15"
-      },
-      "below_dates": [
-        "2026-12-10"
-      ],
+      "support": null,
+      "below_dates": [],
       "low_alert": {
         "date": "2026-10-07",
         "horizon": 252,
         "close": 91.88,
         "provider": "tiingo"
       },
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     },
     "TSLA": {
       "support": null,
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     },
     "NVDA": {
@@ -76,14 +55,14 @@
         "close": 125.53,
         "provider": "tiingo"
       },
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     },
     "ADBE": {
       "support": null,
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     },
     "DECK": {
@@ -95,14 +74,14 @@
         "close": 74.63,
         "provider": "tiingo"
       },
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     },
     "MSFT": {
       "support": null,
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     },
     "V": {
@@ -123,7 +102,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     },
     "TRI": {
@@ -144,7 +123,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     },
     "RELX": {
@@ -170,7 +149,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     },
     "SPGI": {
@@ -191,7 +170,7 @@
       },
       "below_dates": [],
       "low_alert": null,
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     },
     "INTC": {
@@ -203,7 +182,7 @@
         "close": 52.25,
         "provider": "tiingo"
       },
-      "last_scan_date": "2026-12-10",
+      "last_scan_date": "2026-12-11",
       "provider": "tiingo"
     }
   }
