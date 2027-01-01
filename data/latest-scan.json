@@ -1,321 +1,321 @@
 {
   "version": 1,
-  "created_at_utc": "2026-12-31T03:06:49.349274+00:00",
+  "created_at_utc": "2027-01-01T03:17:08.012167+00:00",
   "source": "Tiingo End-of-Day adjusted OHLCV",
   "provider": "tiingo",
   "list": "/home/runner/work/stock-daily-monitor/stock-daily-monitor/stock.txt",
   "dry_run": false,
   "benchmarks": {
     "AAPL": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 339.98,
-      "previous_close": 343.4,
-      "return_pct": -1.0,
-      "high": 343.18,
-      "low": 338.12,
-      "volume": 27782067.0,
-      "volume_ratio_20d": 0.68,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 337.33,
+      "previous_close": 339.98,
+      "return_pct": -0.78,
+      "high": 340.23,
+      "low": 335.1,
+      "volume": 26198853.0,
+      "volume_ratio_20d": 0.65,
       "history_bars": 520
     },
     "ADBE": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 201.79,
-      "previous_close": 205.01,
-      "return_pct": -1.57,
-      "high": 205.78,
-      "low": 201.2,
-      "volume": 3313696.0,
-      "volume_ratio_20d": 0.59,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 202.2,
+      "previous_close": 201.79,
+      "return_pct": 0.2,
+      "high": 202.88,
+      "low": 199.61,
+      "volume": 3390030.0,
+      "volume_ratio_20d": 0.6,
       "history_bars": 520
     },
     "AXP": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 301.47,
-      "previous_close": 305.86,
-      "return_pct": -1.44,
-      "high": 306.35,
-      "low": 301.15,
-      "volume": 1662820.0,
-      "volume_ratio_20d": 0.58,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 298.79,
+      "previous_close": 301.47,
+      "return_pct": -0.89,
+      "high": 300.78,
+      "low": 297.12,
+      "volume": 1767923.0,
+      "volume_ratio_20d": 0.62,
       "history_bars": 520
     },
     "CROX": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 136.77,
-      "previous_close": 140.98,
-      "return_pct": -2.99,
-      "high": 141.2,
-      "low": 136.43,
-      "volume": 802586.0,
-      "volume_ratio_20d": 0.84,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 136.16,
+      "previous_close": 136.77,
+      "return_pct": -0.44,
+      "high": 136.59,
+      "low": 134.46,
+      "volume": 570849.0,
+      "volume_ratio_20d": 0.62,
       "history_bars": 520
     },
     "DECK": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 73.45,
-      "previous_close": 74.19,
-      "return_pct": -1.0,
-      "high": 74.35,
-      "low": 72.68,
-      "volume": 2164545.0,
-      "volume_ratio_20d": 0.59,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 72.54,
+      "previous_close": 73.45,
+      "return_pct": -1.24,
+      "high": 73.0,
+      "low": 72.23,
+      "volume": 1928031.0,
+      "volume_ratio_20d": 0.53,
       "history_bars": 520
     },
     "F": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 12.43,
-      "previous_close": 12.52,
-      "return_pct": -0.72,
-      "high": 12.55,
-      "low": 12.38,
-      "volume": 27090308.0,
-      "volume_ratio_20d": 0.5,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 12.39,
+      "previous_close": 12.43,
+      "return_pct": -0.32,
+      "high": 12.44,
+      "low": 12.27,
+      "volume": 30611289.0,
+      "volume_ratio_20d": 0.59,
       "history_bars": 520
     },
     "FDS": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 310.84,
-      "previous_close": 309.96,
-      "return_pct": 0.28,
-      "high": 314.76,
-      "low": 308.13,
-      "volume": 356879.0,
-      "volume_ratio_20d": 0.66,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 310.12,
+      "previous_close": 310.84,
+      "return_pct": -0.23,
+      "high": 311.06,
+      "low": 307.23,
+      "volume": 363257.0,
+      "volume_ratio_20d": 0.68,
       "history_bars": 520
     },
     "GM": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 90.63,
-      "previous_close": 90.62,
-      "return_pct": 0.01,
-      "high": 91.15,
-      "low": 89.94,
-      "volume": 4609399.0,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 90.31,
+      "previous_close": 90.63,
+      "return_pct": -0.35,
+      "high": 90.72,
+      "low": 89.41,
+      "volume": 4563455.0,
       "volume_ratio_20d": 0.43,
       "history_bars": 520
     },
     "IGV": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 105.59,
-      "previous_close": 104.66,
-      "return_pct": 0.89,
-      "high": 107.47,
-      "low": 104.88,
-      "volume": 5151750.0,
-      "volume_ratio_20d": 0.68,
-      "history_bars": 520
-    },
-    "INTC": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 56.57,
-      "previous_close": 57.5,
-      "return_pct": -1.62,
-      "high": 58.18,
-      "low": 56.2,
-      "volume": 56034165.0,
-      "volume_ratio_20d": 0.63,
-      "history_bars": 520
-    },
-    "LULU": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 97.86,
-      "previous_close": 97.78,
-      "return_pct": 0.08,
-      "high": 99.13,
-      "low": 97.06,
-      "volume": 2802567.0,
-      "volume_ratio_20d": 0.67,
-      "history_bars": 520
-    },
-    "MA": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 676.52,
-      "previous_close": 683.18,
-      "return_pct": -0.97,
-      "high": 685.03,
-      "low": 675.29,
-      "volume": 1976180.0,
-      "volume_ratio_20d": 0.73,
-      "history_bars": 520
-    },
-    "MCO": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 480.68,
-      "previous_close": 482.41,
-      "return_pct": -0.36,
-      "high": 485.68,
-      "low": 478.2,
-      "volume": 833776.0,
-      "volume_ratio_20d": 1.08,
-      "history_bars": 520
-    },
-    "MSFT": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 462.17,
-      "previous_close": 461.84,
-      "return_pct": 0.07,
-      "high": 467.22,
-      "low": 457.77,
-      "volume": 15205491.0,
-      "volume_ratio_20d": 0.59,
-      "history_bars": 520
-    },
-    "NKE": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 32.47,
-      "previous_close": 33.42,
-      "return_pct": -2.84,
-      "high": 33.42,
-      "low": 32.42,
-      "volume": 17392383.0,
-      "volume_ratio_20d": 0.7,
-      "history_bars": 520
-    },
-    "NVDA": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 136.67,
-      "previous_close": 140.11,
-      "return_pct": -2.46,
-      "high": 140.48,
-      "low": 135.24,
-      "volume": 158078705.0,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 104.72,
+      "previous_close": 105.59,
+      "return_pct": -0.82,
+      "high": 106.28,
+      "low": 103.49,
+      "volume": 4560270.0,
       "volume_ratio_20d": 0.62,
       "history_bars": 520
     },
-    "ONON": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 28.42,
-      "previous_close": 28.49,
-      "return_pct": -0.25,
-      "high": 28.68,
-      "low": 28.08,
-      "volume": 6323793.0,
-      "volume_ratio_20d": 0.94,
+    "INTC": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 55.52,
+      "previous_close": 56.57,
+      "return_pct": -1.86,
+      "high": 56.77,
+      "low": 54.79,
+      "volume": 57614647.0,
+      "volume_ratio_20d": 0.67,
       "history_bars": 520
     },
-    "RELX": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 42.83,
-      "previous_close": 42.96,
-      "return_pct": -0.3,
-      "high": 43.1,
-      "low": 42.74,
-      "volume": 809874.0,
-      "volume_ratio_20d": 0.5,
+    "LULU": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 98.66,
+      "previous_close": 97.86,
+      "return_pct": 0.82,
+      "high": 98.75,
+      "low": 96.54,
+      "volume": 2455285.0,
+      "volume_ratio_20d": 0.59,
       "history_bars": 520
     },
-    "RIVN": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 12.73,
-      "previous_close": 12.8,
-      "return_pct": -0.55,
-      "high": 12.9,
-      "low": 12.45,
-      "volume": 25683371.0,
+    "MA": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 663.6,
+      "previous_close": 676.52,
+      "return_pct": -1.91,
+      "high": 676.11,
+      "low": 663.0,
+      "volume": 3782852.0,
+      "volume_ratio_20d": 1.4,
+      "history_bars": 520
+    },
+    "MCO": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 474.39,
+      "previous_close": 480.68,
+      "return_pct": -1.31,
+      "high": 479.34,
+      "low": 471.6,
+      "volume": 612718.0,
       "volume_ratio_20d": 0.8,
       "history_bars": 520
     },
-    "SMH": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 437.14,
-      "previous_close": 444.03,
-      "return_pct": -1.55,
-      "high": 447.84,
-      "low": 433.95,
-      "volume": 6127225.0,
-      "volume_ratio_20d": 0.69,
+    "MSFT": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 457.31,
+      "previous_close": 462.17,
+      "return_pct": -1.05,
+      "high": 462.6,
+      "low": 452.97,
+      "volume": 14269801.0,
+      "volume_ratio_20d": 0.58,
       "history_bars": 520
     },
-    "SPGI": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 469.74,
-      "previous_close": 471.05,
-      "return_pct": -0.28,
-      "high": 473.2,
-      "low": 467.77,
-      "volume": 798549.0,
+    "NKE": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 32.44,
+      "previous_close": 32.47,
+      "return_pct": -0.09,
+      "high": 32.51,
+      "low": 32.04,
+      "volume": 21373211.0,
+      "volume_ratio_20d": 0.87,
+      "history_bars": 520
+    },
+    "NVDA": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 134.85,
+      "previous_close": 136.67,
+      "return_pct": -1.33,
+      "high": 136.64,
+      "low": 133.91,
+      "volume": 139552062.0,
+      "volume_ratio_20d": 0.56,
+      "history_bars": 520
+    },
+    "ONON": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 27.93,
+      "previous_close": 28.42,
+      "return_pct": -1.72,
+      "high": 28.55,
+      "low": 27.79,
+      "volume": 5196221.0,
+      "volume_ratio_20d": 0.77,
+      "history_bars": 520
+    },
+    "RELX": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 42.54,
+      "previous_close": 42.83,
+      "return_pct": -0.68,
+      "high": 42.82,
+      "low": 42.39,
+      "volume": 836207.0,
       "volume_ratio_20d": 0.52,
       "history_bars": 520
     },
+    "RIVN": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 12.71,
+      "previous_close": 12.73,
+      "return_pct": -0.16,
+      "high": 12.96,
+      "low": 12.45,
+      "volume": 29459831.0,
+      "volume_ratio_20d": 0.92,
+      "history_bars": 520
+    },
+    "SMH": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 431.04,
+      "previous_close": 437.14,
+      "return_pct": -1.4,
+      "high": 437.6,
+      "low": 427.43,
+      "volume": 6795491.0,
+      "volume_ratio_20d": 0.78,
+      "history_bars": 520
+    },
+    "SPGI": {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 466.76,
+      "previous_close": 469.74,
+      "return_pct": -0.63,
+      "high": 469.29,
+      "low": 464.75,
+      "volume": 1131677.0,
+      "volume_ratio_20d": 0.76,
+      "history_bars": 520
+    },
     "SPY": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 729.61,
-      "previous_close": 736.27,
-      "return_pct": -0.9,
-      "high": 736.98,
-      "low": 726.93,
-      "volume": 50433278.0,
-      "volume_ratio_20d": 0.99,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 723.41,
+      "previous_close": 729.61,
+      "return_pct": -0.85,
+      "high": 729.18,
+      "low": 718.71,
+      "volume": 65499483.0,
+      "volume_ratio_20d": 1.28,
       "history_bars": 520
     },
     "TRI": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 102.16,
-      "previous_close": 102.17,
-      "return_pct": -0.01,
-      "high": 103.05,
-      "low": 101.27,
-      "volume": 814843.0,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 101.15,
+      "previous_close": 102.16,
+      "return_pct": -0.99,
+      "high": 103.06,
+      "low": 100.66,
+      "volume": 793688.0,
       "volume_ratio_20d": 0.74,
       "history_bars": 520
     },
     "TSLA": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 387.54,
-      "previous_close": 384.24,
-      "return_pct": 0.86,
-      "high": 390.5,
-      "low": 382.33,
-      "volume": 19728872.0,
-      "volume_ratio_20d": 0.62,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 389.99,
+      "previous_close": 387.54,
+      "return_pct": 0.63,
+      "high": 393.19,
+      "low": 383.6,
+      "volume": 24006021.0,
+      "volume_ratio_20d": 0.77,
       "history_bars": 520
     },
     "V": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 443.11,
-      "previous_close": 446.89,
-      "return_pct": -0.85,
-      "high": 448.63,
-      "low": 442.17,
-      "volume": 3436457.0,
-      "volume_ratio_20d": 0.6,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 434.24,
+      "previous_close": 443.11,
+      "return_pct": -2.0,
+      "high": 442.87,
+      "low": 433.59,
+      "volume": 7147964.0,
+      "volume_ratio_20d": 1.27,
       "history_bars": 520
     },
     "XLK": {
-      "date": "2026-12-30",
-      "previous_date": "2026-12-29",
-      "close": 165.25,
-      "previous_close": 166.3,
-      "return_pct": -0.63,
-      "high": 167.63,
-      "low": 164.03,
-      "volume": 9836939.0,
-      "volume_ratio_20d": 0.86,
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "close": 162.99,
+      "previous_close": 165.25,
+      "return_pct": -1.37,
+      "high": 165.29,
+      "low": 161.72,
+      "volume": 7998761.0,
+      "volume_ratio_20d": 0.71,
       "history_bars": 520
     }
   },
@@ -331,20 +331,20 @@
       ],
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 387.54,
-        "previous_close": 384.24,
-        "return_pct": 0.86,
-        "high": 390.5,
-        "low": 382.33,
-        "volume": 19728872.0,
-        "volume_ratio_20d": 0.62,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 389.99,
+        "previous_close": 387.54,
+        "return_pct": 0.63,
+        "high": 393.19,
+        "low": 383.6,
+        "volume": 24006021.0,
+        "volume_ratio_20d": 0.77,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": 1.76,
+      "market_return_pct": -0.85,
+      "market_gap_pp": 1.48,
       "benchmark_type": "peer_equal_weight",
       "benchmark_symbols": [
         "GM",
@@ -354,19 +354,19 @@
       "benchmark_components": [
         {
           "ticker": "GM",
-          "return_pct": 0.01
+          "return_pct": -0.35
         },
         {
           "ticker": "F",
-          "return_pct": -0.72
+          "return_pct": -0.32
         },
         {
           "ticker": "RIVN",
-          "return_pct": -0.55
+          "return_pct": -0.16
         }
       ],
-      "benchmark_return_pct": -0.42,
-      "benchmark_gap_pp": 1.28,
+      "benchmark_return_pct": -0.28,
+      "benchmark_gap_pp": 0.91,
       "benchmark_complete": true,
       "support": null,
       "support_status": "uninitialized",
@@ -380,66 +380,66 @@
       "below_dates": [],
       "support_candidates": [
         {
-          "low": 374.77,
-          "high": 387.89,
-          "center": 381.33,
+          "low": 374.13,
+          "high": 386.75,
+          "center": 380.44,
           "evidence": [
             {
               "kind": "ma50",
-              "center": 384.4164,
+              "center": 384.742,
               "rising_5d": true
             },
             {
               "kind": "ma20",
-              "center": 381.47,
+              "center": 379.73999999999995,
               "rising_5d": false
-            },
-            {
-              "kind": "estimated_volume_cluster",
-              "center": 380.64177857142835,
-              "share_of_120d_volume": 0.115
             },
             {
               "kind": "ma200",
-              "center": 378.79682499999996,
+              "center": 378.75042499999995,
               "rising_5d": false
-            }
-          ],
-          "program_rank": 4,
-          "atr14": 13.13
-        },
-        {
-          "low": 367.52,
-          "high": 380.64,
-          "center": 374.08,
-          "evidence": [
-            {
-              "kind": "estimated_volume_cluster",
-              "center": 374.0789892857141,
-              "share_of_120d_volume": 0.112
-            }
-          ],
-          "program_rank": 2,
-          "atr14": 13.13
-        },
-        {
-          "low": 351.11,
-          "high": 364.23,
-          "center": 357.67,
-          "evidence": [
-            {
-              "kind": "estimated_volume_cluster",
-              "center": 360.9534107142855,
-              "share_of_120d_volume": 0.114
             },
             {
               "kind": "estimated_volume_cluster",
-              "center": 354.39062142857125,
+              "center": 378.532714285714,
+              "share_of_120d_volume": 0.119
+            }
+          ],
+          "program_rank": 4,
+          "atr14": 12.62
+        },
+        {
+          "low": 356.45,
+          "high": 369.07,
+          "center": 362.76,
+          "evidence": [
+            {
+              "kind": "estimated_volume_cluster",
+              "center": 365.91495714285685,
+              "share_of_120d_volume": 0.098
+            },
+            {
+              "kind": "estimated_volume_cluster",
+              "center": 359.6060785714283,
               "share_of_120d_volume": 0.131
             }
           ],
           "program_rank": 2,
-          "atr14": 13.13
+          "atr14": 12.62
+        },
+        {
+          "low": 346.99,
+          "high": 359.61,
+          "center": 353.3,
+          "evidence": [
+            {
+              "kind": "estimated_volume_cluster",
+              "center": 353.29719999999975,
+              "share_of_120d_volume": 0.107
+            }
+          ],
+          "program_rank": 2,
+          "atr14": 12.62
         }
       ],
       "research": [
@@ -452,20 +452,20 @@
       "sector": "SMH",
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 136.67,
-        "previous_close": 140.11,
-        "return_pct": -2.46,
-        "high": 140.48,
-        "low": 135.24,
-        "volume": 158078705.0,
-        "volume_ratio_20d": 0.62,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 134.85,
+        "previous_close": 136.67,
+        "return_pct": -1.33,
+        "high": 136.64,
+        "low": 133.91,
+        "volume": 139552062.0,
+        "volume_ratio_20d": 0.56,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": -1.56,
+      "market_return_pct": -0.85,
+      "market_gap_pp": -0.48,
       "benchmark_type": "sector_etf",
       "benchmark_symbols": [
         "SMH"
@@ -473,11 +473,11 @@
       "benchmark_components": [
         {
           "ticker": "SMH",
-          "return_pct": -1.55
+          "return_pct": -1.4
         }
       ],
-      "benchmark_return_pct": -1.55,
-      "benchmark_gap_pp": -0.91,
+      "benchmark_return_pct": -1.4,
+      "benchmark_gap_pp": 0.07,
       "benchmark_complete": true,
       "support": null,
       "support_status": "uninitialized",
@@ -491,18 +491,32 @@
       "below_dates": [],
       "support_candidates": [
         {
-          "low": 132.3,
-          "high": 138.75,
-          "center": 135.53,
+          "low": 131.64,
+          "high": 137.73,
+          "center": 134.68,
           "evidence": [
             {
               "kind": "ma20",
-              "center": 135.525,
+              "center": 134.6815,
               "rising_5d": false
             }
           ],
           "program_rank": 1,
-          "atr14": 6.45
+          "atr14": 6.09
+        },
+        {
+          "low": 127.95,
+          "high": 134.04,
+          "center": 130.99,
+          "evidence": [
+            {
+              "kind": "estimated_volume_cluster",
+              "center": 130.99243571428565,
+              "share_of_120d_volume": 0.068
+            }
+          ],
+          "program_rank": 2,
+          "atr14": 6.09
         }
       ],
       "research": [
@@ -515,20 +529,20 @@
       "sector": "IGV",
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 201.79,
-        "previous_close": 205.01,
-        "return_pct": -1.57,
-        "high": 205.78,
-        "low": 201.2,
-        "volume": 3313696.0,
-        "volume_ratio_20d": 0.59,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 202.2,
+        "previous_close": 201.79,
+        "return_pct": 0.2,
+        "high": 202.88,
+        "low": 199.61,
+        "volume": 3390030.0,
+        "volume_ratio_20d": 0.6,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": -0.67,
+      "market_return_pct": -0.85,
+      "market_gap_pp": 1.05,
       "benchmark_type": "sector_etf",
       "benchmark_symbols": [
         "IGV"
@@ -536,11 +550,11 @@
       "benchmark_components": [
         {
           "ticker": "IGV",
-          "return_pct": 0.89
+          "return_pct": -0.82
         }
       ],
-      "benchmark_return_pct": 0.89,
-      "benchmark_gap_pp": -2.46,
+      "benchmark_return_pct": -0.82,
+      "benchmark_gap_pp": 1.02,
       "benchmark_complete": true,
       "support": null,
       "support_status": "uninitialized",
@@ -554,36 +568,21 @@
       "below_dates": [],
       "support_candidates": [
         {
-          "low": 200.03,
-          "high": 206.18,
-          "center": 203.1,
-          "evidence": [
-            {
-              "kind": "estimated_volume_cluster",
-              "center": 203.10415714285713,
-              "share_of_120d_volume": 0.058
-            }
-          ],
-          "program_rank": 2,
-          "atr14": 6.15
-        },
-        {
-          "low": 205.1,
-          "high": 211.25,
-          "center": 208.17,
+          "low": 204.33,
+          "high": 209.96,
+          "center": 207.14,
           "evidence": [
             {
               "kind": "ma20",
-              "center": 208.17475000000005,
+              "center": 207.14425,
               "rising_5d": false
             }
           ],
           "program_rank": 1,
-          "atr14": 6.15
+          "atr14": 5.63
         }
       ],
       "research": [
-        "sector_relative_move",
         "support_review"
       ]
     },
@@ -597,20 +596,20 @@
       ],
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 73.45,
-        "previous_close": 74.19,
-        "return_pct": -1.0,
-        "high": 74.35,
-        "low": 72.68,
-        "volume": 2164545.0,
-        "volume_ratio_20d": 0.59,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 72.54,
+        "previous_close": 73.45,
+        "return_pct": -1.24,
+        "high": 73.0,
+        "low": 72.23,
+        "volume": 1928031.0,
+        "volume_ratio_20d": 0.53,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": -0.1,
+      "market_return_pct": -0.85,
+      "market_gap_pp": -0.39,
       "benchmark_type": "peer_equal_weight",
       "benchmark_symbols": [
         "NKE",
@@ -620,19 +619,19 @@
       "benchmark_components": [
         {
           "ticker": "NKE",
-          "return_pct": -2.84
+          "return_pct": -0.09
         },
         {
           "ticker": "CROX",
-          "return_pct": -2.99
+          "return_pct": -0.44
         },
         {
           "ticker": "ONON",
-          "return_pct": -0.25
+          "return_pct": -1.72
         }
       ],
-      "benchmark_return_pct": -2.03,
-      "benchmark_gap_pp": 1.03,
+      "benchmark_return_pct": -0.75,
+      "benchmark_gap_pp": -0.49,
       "benchmark_complete": true,
       "support": null,
       "support_status": "uninitialized",
@@ -646,18 +645,23 @@
       "below_dates": [],
       "support_candidates": [
         {
-          "low": 75.04,
-          "high": 77.1,
-          "center": 76.07,
+          "low": 74.76,
+          "high": 76.6,
+          "center": 75.68,
           "evidence": [
             {
+              "kind": "estimated_volume_cluster",
+              "center": 75.73754285714301,
+              "share_of_120d_volume": 0.061
+            },
+            {
               "kind": "ma20",
-              "center": 76.07000000000002,
+              "center": 75.62450000000001,
               "rising_5d": false
             }
           ],
-          "program_rank": 1,
-          "atr14": 2.07
+          "program_rank": 3,
+          "atr14": 1.85
         }
       ],
       "research": [
@@ -670,20 +674,20 @@
       "sector": "XLK",
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 462.17,
-        "previous_close": 461.84,
-        "return_pct": 0.07,
-        "high": 467.22,
-        "low": 457.77,
-        "volume": 15205491.0,
-        "volume_ratio_20d": 0.59,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 457.31,
+        "previous_close": 462.17,
+        "return_pct": -1.05,
+        "high": 462.6,
+        "low": 452.97,
+        "volume": 14269801.0,
+        "volume_ratio_20d": 0.58,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": 0.97,
+      "market_return_pct": -0.85,
+      "market_gap_pp": -0.2,
       "benchmark_type": "sector_etf",
       "benchmark_symbols": [
         "XLK"
@@ -691,11 +695,11 @@
       "benchmark_components": [
         {
           "ticker": "XLK",
-          "return_pct": -0.63
+          "return_pct": -1.37
         }
       ],
-      "benchmark_return_pct": -0.63,
-      "benchmark_gap_pp": 0.7,
+      "benchmark_return_pct": -1.37,
+      "benchmark_gap_pp": 0.32,
       "benchmark_complete": true,
       "support": null,
       "support_status": "uninitialized",
@@ -709,23 +713,23 @@
       "below_dates": [],
       "support_candidates": [
         {
-          "low": 446.06,
-          "high": 457.23,
-          "center": 451.65,
+          "low": 446.2,
+          "high": 456.43,
+          "center": 451.32,
           "evidence": [
             {
               "kind": "ma20",
-              "center": 453.24300000000005,
+              "center": 452.28149999999994,
               "rising_5d": false
             },
             {
               "kind": "ma200",
-              "center": 450.04746730749343,
+              "center": 450.348959961831,
               "rising_5d": true
             }
           ],
           "program_rank": 2,
-          "atr14": 11.16
+          "atr14": 10.23
         }
       ],
       "research": [
@@ -741,20 +745,20 @@
       ],
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 97.86,
-        "previous_close": 97.78,
-        "return_pct": 0.08,
-        "high": 99.13,
-        "low": 97.06,
-        "volume": 2802567.0,
-        "volume_ratio_20d": 0.67,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 98.66,
+        "previous_close": 97.86,
+        "return_pct": 0.82,
+        "high": 98.75,
+        "low": 96.54,
+        "volume": 2455285.0,
+        "volume_ratio_20d": 0.59,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": 0.98,
+      "market_return_pct": -0.85,
+      "market_gap_pp": 1.67,
       "benchmark_type": "peer_equal_weight",
       "benchmark_symbols": [
         "DECK",
@@ -763,15 +767,15 @@
       "benchmark_components": [
         {
           "ticker": "DECK",
-          "return_pct": -1.0
+          "return_pct": -1.24
         },
         {
           "ticker": "NKE",
-          "return_pct": -2.84
+          "return_pct": -0.09
         }
       ],
-      "benchmark_return_pct": -1.92,
-      "benchmark_gap_pp": 2.0,
+      "benchmark_return_pct": -0.67,
+      "benchmark_gap_pp": 1.49,
       "benchmark_complete": true,
       "support": null,
       "support_status": "uninitialized",
@@ -785,60 +789,68 @@
       "below_dates": [],
       "support_candidates": [
         {
-          "low": 96.94,
-          "high": 100.37,
-          "center": 98.65,
+          "low": 98.55,
+          "high": 101.68,
+          "center": 100.11,
           "evidence": [
             {
               "kind": "estimated_volume_cluster",
-              "center": 99.50977142857138,
-              "share_of_120d_volume": 0.064
-            },
-            {
-              "kind": "estimated_volume_cluster",
-              "center": 97.79408571428567,
-              "share_of_120d_volume": 0.147
+              "center": 100.11245714285708,
+              "share_of_120d_volume": 0.131
             }
           ],
           "program_rank": 2,
-          "atr14": 3.43
+          "atr14": 3.13
         },
         {
-          "low": 94.17,
-          "high": 97.6,
-          "center": 95.89,
+          "low": 96.98,
+          "high": 100.11,
+          "center": 98.55,
           "evidence": [
             {
+              "kind": "estimated_volume_cluster",
+              "center": 98.54819999999994,
+              "share_of_120d_volume": 0.11
+            }
+          ],
+          "program_rank": 2,
+          "atr14": 3.13
+        },
+        {
+          "low": 94.74,
+          "high": 97.87,
+          "center": 96.3,
+          "evidence": [
+            {
+              "kind": "estimated_volume_cluster",
+              "center": 96.9839428571428,
+              "share_of_120d_volume": 0.109
+            },
+            {
               "kind": "ma20",
-              "center": 95.88524999999998,
+              "center": 95.62274999999998,
               "rising_5d": false
             }
           ],
-          "program_rank": 1,
-          "atr14": 3.43
+          "program_rank": 3,
+          "atr14": 3.13
         },
         {
-          "low": 99.86,
-          "high": 103.29,
-          "center": 101.58,
+          "low": 100.34,
+          "high": 103.47,
+          "center": 101.9,
           "evidence": [
             {
               "kind": "ma50",
-              "center": 101.92989999999998,
+              "center": 101.90429999999998,
               "rising_5d": true
-            },
-            {
-              "kind": "estimated_volume_cluster",
-              "center": 101.2254571428571,
-              "share_of_120d_volume": 0.135
             }
           ],
-          "program_rank": 3,
-          "atr14": 3.43
+          "program_rank": 1,
+          "atr14": 3.13
         }
       ],
       "research": [
-        "peer_relative_move",
         "support_review"
       ]
     },
@@ -851,20 +863,20 @@
       ],
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 443.11,
-        "previous_close": 446.89,
-        "return_pct": -0.85,
-        "high": 448.63,
-        "low": 442.17,
-        "volume": 3436457.0,
-        "volume_ratio_20d": 0.6,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 434.24,
+        "previous_close": 443.11,
+        "return_pct": -2.0,
+        "high": 442.87,
+        "low": 433.59,
+        "volume": 7147964.0,
+        "volume_ratio_20d": 1.27,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": 0.05,
+      "market_return_pct": -0.85,
+      "market_gap_pp": -1.15,
       "benchmark_type": "peer_equal_weight",
       "benchmark_symbols": [
         "MA",
@@ -873,15 +885,15 @@
       "benchmark_components": [
         {
           "ticker": "MA",
-          "return_pct": -0.97
+          "return_pct": -1.91
         },
         {
           "ticker": "AXP",
-          "return_pct": -1.44
+          "return_pct": -0.89
         }
       ],
-      "benchmark_return_pct": -1.21,
-      "benchmark_gap_pp": 0.36,
+      "benchmark_return_pct": -1.4,
+      "benchmark_gap_pp": -0.6,
       "benchmark_complete": true,
       "support": {
         "low": 358.71,
@@ -915,20 +927,20 @@
       ],
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 102.16,
-        "previous_close": 102.17,
-        "return_pct": -0.01,
-        "high": 103.05,
-        "low": 101.27,
-        "volume": 814843.0,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 101.15,
+        "previous_close": 102.16,
+        "return_pct": -0.99,
+        "high": 103.06,
+        "low": 100.66,
+        "volume": 793688.0,
         "volume_ratio_20d": 0.74,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": 0.89,
+      "market_return_pct": -0.85,
+      "market_gap_pp": -0.14,
       "benchmark_type": "peer_equal_weight",
       "benchmark_symbols": [
         "SPGI",
@@ -938,19 +950,19 @@
       "benchmark_components": [
         {
           "ticker": "SPGI",
-          "return_pct": -0.28
+          "return_pct": -0.63
         },
         {
           "ticker": "MCO",
-          "return_pct": -0.36
+          "return_pct": -1.31
         },
         {
           "ticker": "FDS",
-          "return_pct": 0.28
+          "return_pct": -0.23
         }
       ],
-      "benchmark_return_pct": -0.12,
-      "benchmark_gap_pp": 0.11,
+      "benchmark_return_pct": -0.72,
+      "benchmark_gap_pp": -0.27,
       "benchmark_complete": true,
       "support": {
         "low": 92.5,
@@ -984,20 +996,20 @@
       ],
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 42.83,
-        "previous_close": 42.96,
-        "return_pct": -0.3,
-        "high": 43.1,
-        "low": 42.74,
-        "volume": 809874.0,
-        "volume_ratio_20d": 0.5,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 42.54,
+        "previous_close": 42.83,
+        "return_pct": -0.68,
+        "high": 42.82,
+        "low": 42.39,
+        "volume": 836207.0,
+        "volume_ratio_20d": 0.52,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": 0.6,
+      "market_return_pct": -0.85,
+      "market_gap_pp": 0.17,
       "benchmark_type": "peer_equal_weight",
       "benchmark_symbols": [
         "TRI",
@@ -1007,19 +1019,19 @@
       "benchmark_components": [
         {
           "ticker": "TRI",
-          "return_pct": -0.01
+          "return_pct": -0.99
         },
         {
           "ticker": "SPGI",
-          "return_pct": -0.28
+          "return_pct": -0.63
         },
         {
           "ticker": "MCO",
-          "return_pct": -0.36
+          "return_pct": -1.31
         }
       ],
-      "benchmark_return_pct": -0.22,
-      "benchmark_gap_pp": -0.08,
+      "benchmark_return_pct": -0.98,
+      "benchmark_gap_pp": 0.3,
       "benchmark_complete": true,
       "support": {
         "low": 32.2,
@@ -1058,20 +1070,20 @@
       ],
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 469.74,
-        "previous_close": 471.05,
-        "return_pct": -0.28,
-        "high": 473.2,
-        "low": 467.77,
-        "volume": 798549.0,
-        "volume_ratio_20d": 0.52,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 466.76,
+        "previous_close": 469.74,
+        "return_pct": -0.63,
+        "high": 469.29,
+        "low": 464.75,
+        "volume": 1131677.0,
+        "volume_ratio_20d": 0.76,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": 0.62,
+      "market_return_pct": -0.85,
+      "market_gap_pp": 0.22,
       "benchmark_type": "peer_equal_weight",
       "benchmark_symbols": [
         "MCO",
@@ -1081,19 +1093,19 @@
       "benchmark_components": [
         {
           "ticker": "MCO",
-          "return_pct": -0.36
+          "return_pct": -1.31
         },
         {
           "ticker": "FDS",
-          "return_pct": 0.28
+          "return_pct": -0.23
         },
         {
           "ticker": "TRI",
-          "return_pct": -0.01
+          "return_pct": -0.99
         }
       ],
-      "benchmark_return_pct": -0.03,
-      "benchmark_gap_pp": -0.25,
+      "benchmark_return_pct": -0.84,
+      "benchmark_gap_pp": 0.21,
       "benchmark_complete": true,
       "support": {
         "low": 406.09,
@@ -1123,20 +1135,20 @@
       "sector": "SMH",
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 56.57,
-        "previous_close": 57.5,
-        "return_pct": -1.62,
-        "high": 58.18,
-        "low": 56.2,
-        "volume": 56034165.0,
-        "volume_ratio_20d": 0.63,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 55.52,
+        "previous_close": 56.57,
+        "return_pct": -1.86,
+        "high": 56.77,
+        "low": 54.79,
+        "volume": 57614647.0,
+        "volume_ratio_20d": 0.67,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": -0.72,
+      "market_return_pct": -0.85,
+      "market_gap_pp": -1.01,
       "benchmark_type": "sector_etf",
       "benchmark_symbols": [
         "SMH"
@@ -1144,11 +1156,11 @@
       "benchmark_components": [
         {
           "ticker": "SMH",
-          "return_pct": -1.55
+          "return_pct": -1.4
         }
       ],
-      "benchmark_return_pct": -1.55,
-      "benchmark_gap_pp": -0.07,
+      "benchmark_return_pct": -1.4,
+      "benchmark_gap_pp": -0.46,
       "benchmark_complete": true,
       "support": null,
       "support_status": "uninitialized",
@@ -1157,56 +1169,37 @@
         "status": "no_new_low",
         "notify": false,
         "previous_120d_low": 51.28,
-        "previous_252d_low": 36.68
+        "previous_252d_low": 36.9
       },
       "below_dates": [],
       "support_candidates": [
         {
-          "low": 54.97,
-          "high": 57.92,
-          "center": 56.44,
+          "low": 55.18,
+          "high": 57.96,
+          "center": 56.57,
           "evidence": [
             {
               "kind": "ma20",
-              "center": 56.8205,
+              "center": 56.57149999999999,
               "rising_5d": false
-            },
-            {
-              "kind": "estimated_volume_cluster",
-              "center": 56.061128571428576,
-              "share_of_120d_volume": 0.056
             }
           ],
-          "program_rank": 3,
-          "atr14": 2.95
+          "program_rank": 1,
+          "atr14": 2.78
         },
         {
-          "low": 51.64,
-          "high": 54.59,
-          "center": 53.11,
+          "low": 51.43,
+          "high": 54.21,
+          "center": 52.82,
           "evidence": [
             {
               "kind": "estimated_volume_cluster",
-              "center": 53.11054285714286,
+              "center": 52.817557142857154,
               "share_of_120d_volume": 0.06
             }
           ],
           "program_rank": 2,
-          "atr14": 2.95
-        },
-        {
-          "low": 57.54,
-          "high": 60.49,
-          "center": 59.01,
-          "evidence": [
-            {
-              "kind": "estimated_volume_cluster",
-              "center": 59.01171428571429,
-              "share_of_120d_volume": 0.076
-            }
-          ],
-          "program_rank": 2,
-          "atr14": 2.95
+          "atr14": 2.78
         }
       ],
       "research": [
@@ -1219,20 +1212,20 @@
       "sector": "XLK",
       "status": "ok",
       "daily": {
-        "date": "2026-12-30",
-        "previous_date": "2026-12-29",
-        "close": 339.98,
-        "previous_close": 343.4,
-        "return_pct": -1.0,
-        "high": 343.18,
-        "low": 338.12,
-        "volume": 27782067.0,
-        "volume_ratio_20d": 0.68,
+        "date": "2026-12-31",
+        "previous_date": "2026-12-30",
+        "close": 337.33,
+        "previous_close": 339.98,
+        "return_pct": -0.78,
+        "high": 340.23,
+        "low": 335.1,
+        "volume": 26198853.0,
+        "volume_ratio_20d": 0.65,
         "history_bars": 520
       },
       "market_ticker": "SPY",
-      "market_return_pct": -0.9,
-      "market_gap_pp": -0.1,
+      "market_return_pct": -0.85,
+      "market_gap_pp": 0.07,
       "benchmark_type": "sector_etf",
       "benchmark_symbols": [
         "XLK"
@@ -1240,11 +1233,11 @@
       "benchmark_components": [
         {
           "ticker": "XLK",
-          "return_pct": -0.63
+          "return_pct": -1.37
         }
       ],
-      "benchmark_return_pct": -0.63,
-      "benchmark_gap_pp": -0.37,
+      "benchmark_return_pct": -1.37,
+      "benchmark_gap_pp": 0.59,
       "benchmark_complete": true,
       "support": {
         "low": 318.53,
